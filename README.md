@@ -1,6 +1,6 @@
 # Mudit Kumar
 
-Senior Software Engineer & Tech Lead, based in New Delhi. I build backend systems for warehouse and logistics operations with Java and Spring Boot, and I also build AI apps with Python, LangChain, and LLMs.
+Senior Software Engineer & Tech Lead, based in Gurugram. I build backend systems for warehouse and logistics operations with Java and Spring Boot, and I also build AI apps with Python, LangChain, and LLMs.
 
 ## What I work on
 
