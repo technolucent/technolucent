@@ -14,12 +14,10 @@ Java · Spring Boot · PostgreSQL · Docker · REST · Microservices · Python �
 
 ## Projects
 
-- [AITaker WMS](link): Spring Boot WMS with Shopify integration, Docker, and automated tests
-- [WMS Architecture](link): design for high-throughput cycle counting and inventory adjustments
-- [Banking Reference](link): Spring Boot microservices reference architecture
-- [RAG with Evaluation](https://github.com/technolucent/rag-eval): citations, Precision@1 evaluation, hybrid search (BM25 + vector)
-- [Simple RAG Chatbot](https://github.com/technolucent/Simple-rag-chatbot): interactive RAG with LangChain & Hugging Face
-- [HF Model Test](https://github.com/technolucent/hf-model-test): Hugging Face model loading starter
+- [Inventory Adjustment Service](https://github.com/technolucent/inventory-adjustment-service): Event-driven inventory adjustments with PostgreSQL outbox, idempotency, and optimistic locking
+- [RAG with Evaluation](https://github.com/technolucent/rag-eval): Document Q&A with role-based access, guardrails, hybrid search, and 100% Precision@1 on 50 queries
+- [AI Agent](https://github.com/technolucent/ai-agent): Tool-using agent with calculator and search, FastAPI + Docker
+- [Simple RAG Chatbot](https://github.com/technolucent/Simple-rag-chatbot): Interactive RAG with LangChain & Hugging Face
 
 ## Currently
 
